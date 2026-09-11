@@ -4,6 +4,10 @@ An AI search bar for your ProcessWire site. Visitors describe what they want, in
 
 Somebody types "when are you open at the weekend" and the bar finds your Opening hours page, although not one of those words is in its title.
 
+![Visitors describe what they want, and the bar finds it](assets/understands.png)
+
+![Takes the place of your search box](assets/replaces.png)
+
 ## What it does
 
 - Finds pages, articles and products by meaning, not just by exact words
