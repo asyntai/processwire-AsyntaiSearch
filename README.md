@@ -4,9 +4,9 @@ An AI search bar for your ProcessWire site. Visitors describe what they want, in
 
 Somebody types "when are you open at the weekend" and the bar finds your Opening hours page, although not one of those words is in its title.
 
-![Visitors describe what they want, and the bar finds it](assets/understands.png)
+![Visitors describe what they want, and the bar finds it](https://raw.githubusercontent.com/asyntai/processwire-AsyntaiSearch/main/assets/understands.png)
 
-![Takes the place of your search box](assets/replaces.png)
+![Takes the place of your search box](https://raw.githubusercontent.com/asyntai/processwire-AsyntaiSearch/main/assets/replaces.png)
 
 ## What it does
 
