@@ -4,6 +4,8 @@ An AI search bar for your ProcessWire site. Visitors describe what they want, in
 
 Somebody types "when are you open at the weekend" and the bar finds your Opening hours page, although not one of those words is in its title.
 
+Learn more about our [AI search plugin](https://asyntai.com/ai-search-plugin/) for websites.
+
 ![Visitors describe what they want, and the bar finds it](https://raw.githubusercontent.com/asyntai/processwire-AsyntaiSearch/main/assets/understands.png)
 
 ![Takes the place of your search box](https://raw.githubusercontent.com/asyntai/processwire-AsyntaiSearch/main/assets/replaces.png)
